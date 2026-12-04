@@ -6,11 +6,11 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "ssid.ai OUI change history (https://github.com/Drumworks/oui-change-history)",
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "first_observed": "2016-07-29",
-  "last_observed": "2026-12-03",
-  "observation_count": 171,
-  "change_count": 2357,
+  "last_observed": "2026-12-04",
+  "observation_count": 172,
+  "change_count": 2358,
   "changes": [
     {
       "oui_prefix": "000048",
@@ -21224,6 +21224,15 @@
       "change_type": "renamed",
       "previous_org": "PacketFront Network Products AB",
       "current_org": "Waystream AB"
+    },
+    {
+      "oui_prefix": "002360",
+      "observed_at": "2026-12-04T04:00:16.000Z",
+      "source_url": "https://standards-oui.ieee.org/oui/oui.csv",
+      "source_archive_url": null,
+      "change_type": "renamed",
+      "previous_org": "Lookit Technology Co., Ltd",
+      "current_org": "SHENZHEN ZHEREN TECHNOLOGY CO., LTD."
     }
   ]
 }
