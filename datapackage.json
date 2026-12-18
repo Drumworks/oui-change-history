@@ -2,10 +2,10 @@
   "profile": "tabular-data-package",
   "name": "oui-change-history",
   "title": "OUI change history",
-  "description": "Observed changes to the IEEE OUI registry across 185 dated captures between 2016-07-29 and 2026-12-17: 2073 renames, 5 withdrawals, 0 reassignments and 283 formatting-only restyles. The IEEE publishes current state only.",
+  "description": "Observed changes to the IEEE OUI registry across 186 dated captures between 2016-07-29 and 2026-12-18: 2073 renames, 5 withdrawals, 0 reassignments and 283 formatting-only restyles. The IEEE publishes current state only.",
   "homepage": "https://ssid.ai/directory",
-  "version": "2026-12-17",
-  "created": "2026-12-17",
+  "version": "2026-12-18",
+  "created": "2026-12-18",
   "licenses": [
     {
       "name": "CC-BY-4.0",
