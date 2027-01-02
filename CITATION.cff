@@ -11,13 +11,13 @@ authors:
     country: AE
 repository-code: https://github.com/Drumworks/oui-change-history
 url: https://ssid.ai/directory
-date-released: 2027-01-01
-version: 2027-01-01
+date-released: 2027-01-02
+version: 2027-01-02
 abstract: >-
   A change history for the IEEE OUI registry, which the IEEE itself publishes as
-  current state only. Reconstructed from 200 dated captures of
+  current state only. Reconstructed from 201 dated captures of
   https://standards-oui.ieee.org/oui/oui.csv between 2016-07-29 and
-  2027-01-01, 2078 rename events across 1872
+  2027-01-02, 2078 rename events across 1872
   prefixes are recorded, plus 5 withdrawals and
   0 reassignments, plus 283 formatting-only restyles that are typed
   separately and excluded from the headline. 1877 of the
